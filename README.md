@@ -6,6 +6,8 @@
 
 Each project is a drink on a bar shelf. Pick a glass to explore the project, or open the menu to browse the full collection. I built both views in Next.js and TypeScript, with custom SVG illustrations.
 
+[![CI](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/Jacobotaboadaesteban/jacobo-taboada-portfolio/actions/workflows/ci.yml)
+
 ## Cómo funciona la barra
 
 | Parte | Código |
