@@ -1,6 +1,18 @@
-# Jacobo Taboada Esteban — Portfolio
+<img align="right" src="./src/app/icon.svg" width="64" alt="" />
 
-Portfolio personal bilingüe (español e inglés) con una estética de bar contemporáneo. Los proyectos se presentan como bebidas en una estantería y se pueden explorar desde la barra o desde la carta. Cada ficha incluye resumen, pasos, resultados y herramientas.
+# Jacobo Taboada Esteban · Portfolio
+
+**[Visit the portfolio ↗](https://jacobo-taboada-portfolio.vercel.app/)** · Español / English
+
+Each project is a drink on a bar shelf. Pick a glass to explore the project, or open the menu to browse the full collection. I built both views in Next.js and TypeScript, with custom SVG illustrations.
+
+## Cómo funciona la barra
+
+| Parte | Código |
+| --- | --- |
+| Las copas | [Ilustraciones de la estantería en SVG](./src/components/bar-art.tsx) |
+| La interacción | [Barra, carta y fichas de los proyectos](./src/components/portfolio.tsx) |
+| El contenido | [Datos de cada proyecto y textos en ambos idiomas](./src/data/portfolio.ts) |
 
 ## Tecnologías
 
@@ -40,11 +52,11 @@ npm start
 
 ## Proyectos
 
-- **FaceID-Desk:** prototipo académico de verificación facial 1:1 con webcam y detección básica de parpadeo.
-- **Pulso:** dashboard personal full stack para finanzas, gimnasio, agenda y objetivos semanales. Novedad destacada con demo local y datos ficticios.
+- **[FaceID-Desk](https://github.com/Jacobotaboadaesteban/FaceID-Desk-GitHub)** · prototipo académico de verificación facial 1:1 con webcam y detección básica de parpadeo.
+- **[Pulso](https://github.com/Jacobotaboadaesteban/pulso)** · dashboard personal full stack para finanzas, gimnasio, agenda y objetivos semanales. Novedad destacada con demo local y datos ficticios.
 - **Mario Bros (fuera de carta):** juego de plataformas hecho con Python y Pyxel, conservado como proyecto anterior.
 - **TeesForKindness:** tienda web colaborativa; enlaza al repositorio original del equipo.
-- **Survival Analysis:** análisis de datos de pacientes pediátricos con PCA, K-means y métodos de supervivencia.
+- **[Survival Analysis](https://github.com/Jacobotaboadaesteban/lab2-survival-analysis)** · análisis de datos de pacientes pediátricos con PCA, K-means y métodos de supervivencia.
 - **MemorIA:** producto de salud digital en desarrollo.
 - **HPE Project:** análisis de tráfico de red y herramientas MCP; repositorio próximamente.
 
@@ -52,7 +64,7 @@ Los proyectos incluyen su estado actual en la web. FaceID-Desk se presenta como 
 
 ## Editar contenido
 
-El contenido bilingüe, los textos y los datos de proyectos se encuentran en `src/data/portfolio.ts`. Los componentes están en `src/components/portfolio.tsx` y `src/components/bar-art.tsx`; los estilos generales están en `src/app/globals.css`.
+Para actualizar una ficha, edita sus textos en español e inglés en [portfolio.ts](./src/data/portfolio.ts). Los estilos generales están en [globals.css](./src/app/globals.css).
 
 La foto del portfolio se sirve desde `public/images/jacobo.jpg`. Las referencias visuales de `design-references/` se conservan localmente y no se incluyen en el repositorio.
 
